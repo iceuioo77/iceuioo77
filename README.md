@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi there 👋 I'm Yixin Xu
+I'm a MSCS student at University of Southern California.
 
-<!--
-**iceuioo77/iceuioo77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 About Me
+- 🔭 I’m currently focusing on advanced **Data Structures & Algorithms** and **System Design**.
+- ⚙️ I’m learning: **Spring Boot, Kubernetes, and Distributed Systems**.
+- 💬 Ask me about: Java, Python, or my journey in CS.
+- 🎯 Goal: Looking for a Software Engineering Internship role for summer/26.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+- **Languages:** Java, Python, C++, SQL, JavaScript
+- **Frameworks/Tools:** Git, Docker, Spring, React, AWS
+- **CS Fundamentals:** OS, Computer Networks, Database Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 GitHub Stats
+![My GitHub Stats](https://github-readme-stats.vercel.app/api?username=iceuioo77&show_icons=true&theme=tokyonight)
+
+### 📫 Connect with me
+- **Email:** yixinx@usc.edu
+
+---
+*"Code is like humor. When you have to explain it, it’s bad."*
